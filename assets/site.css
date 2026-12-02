@@ -141,8 +141,8 @@ nav a:hover, nav a[aria-current="page"] { border-color: var(--pine); }
 }
 
 /* Original landing page look (restored Dec 2026) */
-.hero-black { background: linear-gradient(rgba(0, 0, 0, .62), rgba(0, 0, 0, .62)), url("./hero-price-tags.jpg") center/cover no-repeat, #000; color: #fff; text-align: center; padding: clamp(4rem, 12vw, 8rem) 0; }
-.hero-black h1 { font-family: system-ui, sans-serif; font-weight: 700; color: #fff; margin-bottom: 1.4rem; }
+.hero-black { background: linear-gradient(rgba(0, 0, 0, .35), rgba(0, 0, 0, .35)), url("./hero-bright-living-room.jpg") center/cover no-repeat, #000; color: #fff; text-align: center; padding: clamp(4rem, 12vw, 8rem) 0; }
+.hero-black h1 { font-family: system-ui, sans-serif; font-weight: 700; color: #fff; margin-bottom: 1.4rem; text-shadow: 0 2px 12px rgba(0, 0, 0, .45); }
 .hero-black p { margin: 0; }
 .hero-black a { color: #fff; text-decoration: none; font-size: 1.15rem; }
 .hero-black a:hover { text-decoration: underline; }
