@@ -141,7 +141,7 @@ nav a:hover, nav a[aria-current="page"] { border-color: var(--pine); }
 }
 
 /* Original landing page look (restored Dec 2026) */
-.hero-black { background: #000; color: #fff; text-align: center; padding: clamp(4rem, 12vw, 8rem) 0; }
+.hero-black { background: linear-gradient(rgba(0, 0, 0, .62), rgba(0, 0, 0, .62)), url("./hero-price-tags.jpg") center/cover no-repeat, #000; color: #fff; text-align: center; padding: clamp(4rem, 12vw, 8rem) 0; }
 .hero-black h1 { font-family: system-ui, sans-serif; font-weight: 700; color: #fff; margin-bottom: 1.4rem; }
 .hero-black p { margin: 0; }
 .hero-black a { color: #fff; text-decoration: none; font-size: 1.15rem; }
