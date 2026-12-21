@@ -1,79 +1,402 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Granite Bay Estate Sales | Roseville, CA</title>
-  <meta name="description" content="Full-service estate sales, liquidations, buyouts, and downsizing in Roseville and the greater Sacramento area.">
-  <link rel="canonical" href="https://granitebayestatesales.com/">
-  <meta property="og:title" content="Granite Bay Estate Sales | Roseville, CA">
-  <meta property="og:description" content="Full-service estate sales, liquidations, buyouts, and downsizing in Roseville and the greater Sacramento area.">
-  <meta property="og:url" content="https://granitebayestatesales.com/">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="./assets/logo.png" type="image/png">
-  <link rel="stylesheet" href="./assets/site.css?v=4">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Granite Bay Estate Sales, LLC | Estate Liquidation in Placer and Sacramento Counties</title>
+<meta name="description" content="Granite Bay Estate Sales, LLC — a full-service estate and liquidation company based in Placer County, serving most communities in Placer and Sacramento Counties and, on occasion, further out. No upfront costs. Free consultation. Call 916-626-7906.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0d0c0a; --panel:#161410; --panel2:#1e1b14;
+  --gold:#c9a24b; --gold-light:#e3c87e; --olive:#6b6b3a; --olive-dark:#3f4023;
+  --cream:#f5eedd; --cream-dim:#d8cfb8; --ink:#241f14;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Source Sans 3',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--black);color:var(--cream);line-height:1.6;font-size:17px}
+a{color:var(--gold-light)}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;font-weight:600}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);color:var(--gold-light);margin-bottom:.5em}
+h3{font-size:1.25rem;color:var(--gold-light);margin-bottom:.4em}
+section{padding:64px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--gold);margin-bottom:.8em}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.02rem;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink)}
+.btn-outline{border:2px solid var(--gold);color:var(--gold-light);background:rgba(13,12,10,.45)}
+.btn-outline:hover{background:rgba(201,162,75,.18)}
+
+/* Top bar */
+.topbar{background:linear-gradient(90deg,var(--olive-dark),#57552c 55%,var(--olive-dark));color:var(--cream);text-align:center;padding:9px 16px;font-weight:600;letter-spacing:.04em;font-size:.98rem}
+
+/* Header */
+header.site{background:var(--black);border-bottom:1px solid rgba(201,162,75,.35);position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;gap:18px;padding:14px 22px;max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.brand{text-decoration:none;color:var(--cream);line-height:1.15;margin-right:auto}
+.brand .name{font-family:var(--serif);font-size:1.35rem;font-weight:700;color:var(--gold-light);white-space:nowrap}
+.brand .sub{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim)}
+nav.main{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav.main a{color:var(--cream);text-decoration:none;font-weight:600}
+nav.main a:hover{color:var(--gold-light)}
+nav.main a.tab{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;white-space:nowrap}
+.call-btn{white-space:nowrap;background:transparent;border:2px solid var(--gold);color:var(--gold-light);padding:9px 18px;border-radius:999px;font-weight:700;text-decoration:none}
+.call-btn:hover{background:rgba(201,162,75,.15)}
+
+/* Upcoming sales */
+.upcoming{background:linear-gradient(180deg,#14120d,var(--black));padding:34px 0 8px}
+.upcoming-box{border:2px dashed rgba(201,162,75,.65);border-radius:16px;background:rgba(201,162,75,.06);padding:30px 34px;text-align:center}
+.upcoming-box h2{margin-bottom:.25em}
+.upcoming-box p{color:var(--cream-dim);max-width:640px;margin:0 auto 20px}
+
+/* Hero */
+.hero{position:relative;background:#000 url('assets/hero-dining-table.webp') center right/cover no-repeat;padding:96px 0 84px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,7,.93) 0%,rgba(10,9,7,.82) 42%,rgba(10,9,7,.35) 72%,rgba(10,9,7,.12) 100%)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);color:#fff;max-width:640px}
+.hero .tagline{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--gold-light);margin:.45em 0 .6em}
+.hero .intro{max-width:560px;color:var(--cream);font-size:1.12rem;margin-bottom:30px}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:36px}
+.hero-pills{list-style:none;display:flex;gap:12px;flex-wrap:wrap;max-width:760px}
+.hero-pills li{border:1.5px solid rgba(201,162,75,.75);border-radius:999px;padding:9px 18px;background:rgba(13,12,10,.55);font-weight:600;font-size:.97rem}
+.hero-pills li::before{content:"✓ ";color:var(--gold-light);font-weight:700}
+@media(min-width:1280px){.hero-pills{flex-wrap:nowrap;max-width:none}.hero-pills li{white-space:nowrap}}
+
+/* Services strip */
+.strip{background:linear-gradient(90deg,var(--olive-dark),#6a6835,var(--olive-dark));text-align:center;padding:16px 20px;font-family:var(--serif);font-size:1.12rem;letter-spacing:.05em;color:var(--cream)}
+.strip span{color:var(--gold-light);margin:0 10px}
+
+/* Cards / grids */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid rgba(201,162,75,.3);border-radius:16px;padding:30px}
+.card p{color:var(--cream-dim)}
+.card .icon{font-size:1.9rem;margin-bottom:14px;color:var(--gold)}
+.band{background:linear-gradient(135deg,#191712,#23200f 60%,#2c2a15)}
+.band-cream{background:var(--cream);color:var(--ink)}
+.band-cream h2,.band-cream h3{color:#6d5518}
+.band-cream p{color:#453d2a}
+.band-cream .card{background:#fffdf4;border-color:rgba(109,85,24,.3)}
+.band-cream .card p{color:#453d2a}
+ul.check{list-style:none;display:grid;gap:14px}
+ul.check li{background:var(--panel);border:1px solid rgba(201,162,75,.3);border-radius:12px;padding:18px 20px 18px 52px;position:relative;color:var(--cream-dim)}
+ul.check li::before{content:"✓";position:absolute;left:18px;top:16px;color:var(--gold-light);font-weight:700;font-size:1.15rem}
+ul.check li strong{color:var(--cream)}
+.lead{max-width:760px;color:var(--cream-dim);margin-bottom:36px;font-size:1.08rem}
+.band-cream .lead{color:#453d2a}
+
+/* Steps */
+.steps{counter-reset:step}
+.step{background:var(--panel);border:1px solid rgba(201,162,75,.3);border-radius:16px;padding:28px;position:relative}
+.step::before{counter-increment:step;content:counter(step);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);font-family:var(--serif);font-weight:700;font-size:1.25rem;margin-bottom:16px}
+.step p{color:var(--cream-dim)}
+
+/* Categories */
+.cats{display:flex;flex-wrap:wrap;gap:12px}
+.cats span{border:1.5px solid rgba(201,162,75,.55);border-radius:999px;padding:9px 18px;background:rgba(201,162,75,.07);font-weight:600}
+
+/* FAQ */
+.faq-item{border:1px solid rgba(201,162,75,.3);border-radius:12px;margin-bottom:14px;background:var(--panel);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;color:var(--cream);font-family:var(--sans);font-size:1.05rem;font-weight:700;padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q .chev{color:var(--gold-light);transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 24px 22px;color:var(--cream-dim)}
+.faq-item.open .faq-a{display:block}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.contact-card{background:var(--panel);border:1px solid rgba(201,162,75,.35);border-radius:16px;padding:32px}
+.contact-card dl{display:grid;gap:16px}
+.contact-card dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);font-weight:700}
+.contact-card dd{font-size:1.12rem}
+.contact-card dd a{color:var(--cream);text-decoration:none;font-weight:600}
+.contact-card dd a:hover{color:var(--gold-light)}
+
+/* Commission tab + footer */
+.commission-bar{text-align:center;padding:8px 20px 44px;background:var(--black)}
+.commission-tab{display:inline-block;background:linear-gradient(135deg,var(--gold-light),var(--gold));color:var(--ink);font-weight:700;letter-spacing:.06em;padding:13px 38px;border-radius:999px;font-size:1.05rem}
+footer{background:#080706;border-top:1px solid rgba(201,162,75,.3);padding:40px 0;text-align:center;color:var(--cream-dim)}
+footer .fname{font-family:var(--serif);font-size:1.3rem;color:var(--gold-light);margin-bottom:8px}
+footer nav{margin:16px 0;display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+footer nav a{color:var(--cream-dim);text-decoration:none;font-weight:600}
+footer nav a:hover{color:var(--gold-light)}
+
+@media(max-width:900px){
+  .grid-3{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .hero{padding:64px 0 56px;background-position:center}
+  .hero::before{background:linear-gradient(180deg,rgba(10,9,7,.9),rgba(10,9,7,.72) 60%,rgba(10,9,7,.55))}
+  .brand .name{white-space:normal;font-size:1.2rem}
+  .header-inner{gap:12px}
+  nav.main{gap:14px}
+  .upcoming-box{padding:26px 20px}
+}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <a class="brand" href="./">
-        <img src="./assets/logo.png" width="52" height="52" alt="">
-        <span>Granite Bay<span>Estate Sales</span></span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a href="./" aria-current="page">Home</a>
-        <a href="./services/">Services</a>
-        <a href="./upcoming-sales/">Upcoming Sales</a>
-        <a href="./about-us/">About</a>
-        <a href="./f-a-q/">FAQ</a>
-        <a href="./contact/">Contact</a>
-      </nav>
-      <a class="header-phone" href="tel:+19166267906">(916) 626-7906</a>
+
+<div class="topbar">Specializing in Placer and Sacramento Counties</div>
+
+<header class="site">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="Granite Bay Estate Sales, LLC — home">
+      <span class="name">Granite Bay Estate Sales, LLC</span>
+      <span class="sub">Estate Liquidation</span>
+    </a>
+    <nav class="main" aria-label="Main navigation">
+      <a class="tab" href="#upcoming-sales">Upcoming Sales</a>
+      <a href="/services/">Services</a>
+      <a href="/about-us/">About</a>
+      <a href="/f-a-q/">FAQ</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:+19166267906">Call 916-626-7906</a>
+  </div>
+</header>
+
+<!-- ============================================================
+     UPCOMING SALES — EDIT HERE
+     Tim / Helen: to feature a current sale, replace the paragraph
+     and button link below with the sale link, dates & times, and
+     sale details. Keep the heading. Example:
+       <p>Next sale: [dates] in [city]. [details]</p>
+       <a class="btn btn-gold" href="[sale link]">See This Sale</a>
+     ============================================================ -->
+<section class="upcoming" id="upcoming-sales" aria-label="Upcoming sales">
+  <div class="wrap">
+    <div class="upcoming-box">
+      <h2>Upcoming Sales</h2>
+      <p>See our current and upcoming estate sales, with dates, locations, and photos of featured items.</p>
+      <a class="btn btn-gold" href="https://granitebayestatesales.com/upcoming-sales/">View Upcoming Sales</a>
     </div>
-  </header>
-  <main id="main" tabindex="-1" class="landing">
-    <section class="hero-black">
-      <div class="wrap">
-        <h1>Welcome to Granite Bay<br>Estate Sales</h1>
-        <p><a href="tel:+19166267906">(916) 626-7906</a></p>
-      </div>
-    </section>
-    <section class="section">
-      <div class="wrap">
-        <div class="center">
-          <h2>About Us</h2>
-          <div class="divider" aria-hidden="true"></div>
-        </div>
-        <div class="cols">
-          <article>
-            <h3>Why Choose Us</h3>
-            <p>With years of experience and dedicated staff, we can offer you professional, complete, and high-value buyout services, liquidation or estate sales.</p>
-          </article>
-          <article>
-            <h3>How It Works</h3>
-            <p>We handle every aspect of your sale or liquidation with no upfront costs and will organize, market, and sell your items to bring the highest value.</p>
-          </article>
-          <article>
-            <h3>Getting Started</h3>
-            <p>Getting started with us is easy and fast. We'll meet with you to determine the best plan of action for your situation with a timeline that suits your needs.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section class="contact-gray">
-      <div class="wrap narrow center">
-        <h2>Contact Us</h2>
-        <p>Drop us a line!</p>
-        <p><a class="button" href="tel:+19166267906">Call (916) 626-7906</a></p>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <div><strong>Granite Bay Estate Sales</strong><p>Based in Roseville, California</p></div>
-      <a href="tel:+19166267906">(916) 626-7906</a>
+  </div>
+</section>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Granite Bay Estate Sales, LLC</h1>
+    <p class="tagline">&ldquo;No Fee, Stress Free&rdquo; Estate Liquidation</p>
+    <p class="intro">A full-service estate and liquidation company, in business over 11 years, with outstanding reviews of our services from actual clients. We handle the sale from beginning to end — and we can arrange a clean-out, house cleaning and carpet cleaning to finish.</p>
+    <div class="hero-btns">
+      <a class="btn btn-gold" href="tel:+19166267906">Call 916-626-7906</a>
+      <a class="btn btn-outline" href="#contact">Free Consultation</a>
     </div>
-  </footer>
+    <ul class="hero-pills">
+      <li>Full service start to finish or pick and choose your services</li>
+      <li>Commission based</li>
+      <li>No upfront costs</li>
+      <li>Free consultation</li>
+    </ul>
+  </div>
+</section>
+
+<div class="strip" aria-label="Our services">Estate Sales <span>◆</span> Liquidation <span>◆</span> Buyouts <span>◆</span> Downsizing <span>◆</span> Clean Outs</div>
+
+<section class="band">
+  <div class="wrap">
+    <p class="eyebrow">Getting Started Is Easy</p>
+    <h2>Getting Started Is Easy</h2>
+    <p class="lead">One phone call is all it takes. We come out, look things over with you, and give you honest guidance on the best path for your home and belongings — at no charge and with no obligation.</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <div class="icon" aria-hidden="true">☎</div>
+        <h3>Free Consultation</h3>
+        <p>We meet at the home, evaluate your items, and take time to understand your needs and timeline before recommending anything.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">◆</div>
+        <h3>No Upfront Costs</h3>
+        <p>There are no upfront costs. We work on a percentage of the sale, and our fee is simply deducted from the money collected from the proceeds.</p>
+      </div>
+      <div class="card">
+        <div class="icon" aria-hidden="true">✓</div>
+        <h3>We Handle Everything</h3>
+        <p>Sorting, staging, pricing, advertising, and running the sale — full service start to finish, or pick and choose your services.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">What We Do</p>
+    <h2>Our Services</h2>
+    <p class="lead">Based in Placer County, serving most communities in Placer and Sacramento Counties and, on occasion, further out.</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Estate Sales</h3>
+        <p>A professionally run sale in the home. We sort, stage, research, and price everything, advertise to our regular shoppers, staff the sale days, and handle all payments and security.</p>
+      </div>
+      <div class="card">
+        <h3>Liquidation</h3>
+        <p>When a full estate sale is more than you need, we liquidate the contents efficiently and respectfully, with a clean-out, house cleaning and carpet cleaning arranged to finish, if requested.</p>
+      </div>
+      <div class="card">
+        <h3>Buyouts</h3>
+        <p>When a sale isn't the right fit, we may offer to buyout specific collections or even everyday items.</p>
+      </div>
+      <div class="card">
+        <h3>Downsizing or Moving</h3>
+        <p>Moving to a smaller home, moving out of state or country or helping someone transition into a new location? We can give you feedback on what to keep for a sale or otherwise dispose of. We often work in conjunction with local realtors and can handle the entire process without you needing to lift a finger, or even be present at all stages!</p>
+      </div>
+      <div class="card">
+        <h3>Clean Outs</h3>
+        <p>After the sale, we can arrange a clean-out, house cleaning and carpet cleaning so the home is left clean and ready for its next step.</p>
+      </div>
+      <div class="card">
+        <h3>Free Consultation</h3>
+        <p>Not sure where to start? We will walk through the home with you and explain your options. Honest guidance on sale vs. buyout or other options.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="eyebrow">Why Choose Us</p>
+    <h2>Why Choose Us</h2>
+    <p class="lead">In business over 11 years, based in Placer County, and serving most communities in Placer and Sacramento Counties and, on occasion, further out.</p>
+    <ul class="check">
+      <li><strong>We handle everything.</strong> From the first walkthrough to the final clean-up, we manage the whole process. You simply collect your portion of the proceeds.</li>
+      <li><strong>Respectful pace.</strong> You keep your family keepsakes and set aside before the sale takes place.</li>
+      <li><strong>No upfront costs.</strong> We are commission based — our fee comes out of the sale proceeds, never out of your pocket up front.</li>
+      <li><strong>Outstanding Yelp reviews from prior clients.</strong></li>
+      <li><strong>Thousands of regular shoppers</strong> following us from sale to sale because they know we are fair, friendly and professional.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">How It Works</p>
+    <h2>How It Works</h2>
+    <p class="lead">A clear, proven process that takes the work — and the stress — off your shoulders.</p>
+    <div class="grid grid-3 steps">
+      <div class="step">
+        <h3>Free Consultation</h3>
+        <p>We visit the home, evaluate the contents, and talk through your goals, timeline, and options.</p>
+      </div>
+      <div class="step">
+        <h3>Plan &amp; Agreement</h3>
+        <p>We agree on the approach — sale, buyout, or another option — with no upfront costs and everything in writing.</p>
+      </div>
+      <div class="step">
+        <h3>Sort, Stage &amp; Price</h3>
+        <p>Our team sorts and stages the home, researches values, and prices items to sell well.</p>
+      </div>
+      <div class="step">
+        <h3>Advertise the Sale</h3>
+        <p>We photograph featured items and promote the sale to our thousands of regular shoppers.</p>
+      </div>
+      <div class="step">
+        <h3>Sale Days</h3>
+        <p>We staff and run the sale, handle all payments, and keep the home secure throughout.</p>
+      </div>
+      <div class="step">
+        <h3>Clean-Up &amp; Proceeds</h3>
+        <p>We arrange a clean-out, house cleaning and carpet cleaning if requested — and you simply collect your portion of the proceeds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="eyebrow">What We Sell</p>
+    <h2>What We Sell</h2>
+    <p class="lead">From fine furniture and collectibles to everyday household goods, we know how to present and price it all.</p>
+    <div class="cats">
+      <span>Furniture</span><span>Antiques</span><span>Fine China &amp; Crystal</span>
+      <span>Silver &amp; Jewelry</span><span>Artwork</span><span>Collectibles</span>
+      <span>Tools &amp; Garage</span><span>Appliances</span><span>Clothing &amp; Linens</span>
+      <span>Books &amp; Records</span><span>Outdoor &amp; Garden</span><span>Vehicles &amp; More</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What does it cost to get started?<span class="chev" aria-hidden="true">▾</span></button>
+      <div class="faq-a"><p>Nothing up front. The consultation is free, and we work on commission — our fee is a percentage of the sale, deducted from the proceeds after the sale.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Where do you work?<span class="chev" aria-hidden="true">▾</span></button>
+      <div class="faq-a"><p>We are based in Placer County, serving most communities in Placer and Sacramento Counties and, on occasion, further out. Call us and we will let you know if we can help with your location.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Do I need to be there during the sale?<span class="chev" aria-hidden="true">▾</span></button>
+      <div class="faq-a"><p>No. We can handle the entire process without you needing to lift a finger, or even be present at all stages. Many of our clients have already moved or live out of the area.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">What happens to items that don't sell?<span class="chev" aria-hidden="true">▾</span></button>
+      <div class="faq-a"><p>We will discuss options with you in advance, which can include donation, a buyout, or arranging a clean-out, house cleaning and carpet cleaning to finish, if requested.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">Is an estate sale always the right choice?<span class="chev" aria-hidden="true">▾</span></button>
+      <div class="faq-a"><p>Not always. At your free consultation we give honest guidance on sale vs. buyout or other options, based on the contents of the home and your timeline.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow">Free Consultation</p>
+        <h2>Drop Us a Line</h2>
+        <p class="lead">Call today for a free, no-obligation consultation. We will evaluate your items, understand your needs, and explain your options — with no upfront costs, ever.</p>
+        <a class="btn btn-gold" href="tel:+19166267906">Call 916-626-7906</a>
+      </div>
+      <div class="contact-card">
+        <dl>
+          <div><dt>Call or Text</dt><dd><a href="tel:+19166267906">916-626-7906</a></dd></div>
+          <div><dt>Office</dt><dd><a href="tel:+19167744652">916-774-4652</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@granitebayestatesales.com">info@granitebayestatesales.com</a></dd></div>
+          <div><dt>Based In</dt><dd>Placer County</dd></div>
+          <div><dt>Serving</dt><dd>Most communities in Placer and Sacramento Counties and, on occasion, further out</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="commission-bar"><span class="commission-tab">Commission Based</span></div>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">Granite Bay Estate Sales, LLC</p>
+    <p>&ldquo;No Fee, Stress Free&rdquo; Estate Liquidation — specializing in Placer and Sacramento Counties.</p>
+    <nav aria-label="Footer navigation">
+      <a href="#upcoming-sales">Upcoming Sales</a>
+      <a href="/services/">Services</a>
+      <a href="/about-us/">About</a>
+      <a href="/f-a-q/">FAQ</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <p><a href="tel:+19166267906">916-626-7906</a> · <a href="mailto:info@granitebayestatesales.com">info@granitebayestatesales.com</a></p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=btn.parentElement;
+    var open=item.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+});
+</script>
 </body>
 </html>
